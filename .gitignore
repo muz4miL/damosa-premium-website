@@ -1,0 +1,22 @@
+# Dependencies
+node_modules/
+.next/
+
+# Environment variables
+.env*
+!.env.example
+
+# Production builds
+/dist/
+/out/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+
+# IDEs and OS
+.vscode/
+.DS_Store
+
+# Build outputs
+build/
